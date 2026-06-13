@@ -8,9 +8,6 @@ import {
   DragOverlay,
 } from "@dnd-kit/react";
 
-// ─────────────────────────────────────────────
-// Dummy Data
-// ─────────────────────────────────────────────
 const COLUMNS = [
   { id: "todo", title: "To Do" },
   { id: "in-progress", title: "In Progress" },
